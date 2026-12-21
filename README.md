@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 781 | 32 |
+| 782 | 32 |
 
 ---
 
@@ -28,7 +28,7 @@
 - [games](#games) (15)
 - [geometry](#geometry) (19)
 - [graphs](#graphs) (9)
-- [greedy](#greedy) (241)
+- [greedy](#greedy) (242)
 - [hashing](#hashing) (5)
 - [implementation](#implementation) (397)
 - [interactive](#interactive) (1)
@@ -854,6 +854,7 @@
 | 2271C | [XOR Problem](https://codeforces.com/contest/2271/problem/C) | 1400 | [C++20 (GCC 13-64)](https://github.com/prabuddha34/CodeForces-Submissions/blob/HEAD/2271/C%20-%20XOR%20Problem/solution.cpp) |
 | 2284A2 | [15K4JR3B (Hard Version)](https://codeforces.com/contest/2284/problem/A2) | 800 | [C++20 (GCC 13-64)](https://github.com/prabuddha34/CodeForces-Submissions/blob/HEAD/2284/A2%20-%2015K4JR3B%20(Hard%20Version)/solution.cpp) |
 | 2287B | [Satori Komeiji and the Metro](https://codeforces.com/contest/2287/problem/B) | Unrated | [C++20 (GCC 13-64)](https://github.com/prabuddha34/CodeForces-Submissions/blob/HEAD/2287/B%20-%20Satori%20Komeiji%20and%20the%20Metro/solution.cpp) |
+| 2297A | [Insert a Number](https://codeforces.com/contest/2297/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/prabuddha34/CodeForces-Submissions/blob/HEAD/2297/A%20-%20Insert%20a%20Number/solution.cpp) |
 
 ### hashing
 
